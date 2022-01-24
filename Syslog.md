@@ -1,8 +1,8 @@
 A syslog server is created via running the rsyslog process with systemctl. For this to work, port 514 needs to be open permanently for UDP and TCP. Once open, in the /etc/rsyslog.conf file, the `Provides UDP/TCP syslog reception" lines underneath need to be uncommented. </br>
 </br>
-`# firewall-cmd --zone=public --add-port=514/udp --permanent`</br>
-`# firewall-cmd --zone=public --add-port=514/tcp --permanent`</br>
-`# firewall-cmd --reload`</br>
+`# firewall-cmd --zone=public --add-port=514/udp --permanent` </br>
+`# firewall-cmd --zone=public --add-port=514/tcp --permanent` </br>
+`# firewall-cmd --reload` </br>
 
 You can check to see if rsyslog is listening appropriately to these ports</br>
 </br>
