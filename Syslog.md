@@ -4,6 +4,6 @@ A syslog server is created via running the rsyslog process with systemctl. For t
 `# firewall-cmd --zone=public --add-port=514/tcp --permanent` </br>
 `# firewall-cmd --reload` </br>
 
-You can check to see if rsyslog is listening appropriately to these ports</br>
+You can check to see if rsyslog is listening appropriately to these ports </br>
 </br>
 `# sudo netstat -tupan | grep 514`</br>
