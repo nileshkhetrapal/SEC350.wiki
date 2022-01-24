@@ -20,6 +20,13 @@ Each named policy is implemented as a chain in iptables. </br>
 `set interfaces ethernet eth0 address [address]/[netmask]` </br>
 `commit`</br>
 `save`</br>
-
+</br>
+`# configure`
+`# set nat source rule 10 description "NAT FROM DMZ TO WAN"`
+`# set nat source rule 10 outbound-interface eth0`
+`# set nat source rule 10 source address 172.16.50.0/29`
+`# set nat source rule 10 translation address masquerade`
+`# commit `
+`# save`
 
 `set system host-name fw1-yourname`
